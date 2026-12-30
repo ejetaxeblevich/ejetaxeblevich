@@ -96,7 +96,7 @@ Trying to learning and use:
         <img src="https://img.shields.io/github/downloads/ejetaxeblevich/XMLParser/total?label=%F0%9F%A1%87&labelColor=green&color=green" alt="XMLParserDownloads" />
       </td>
       <td>
-        <img src="https://img.shields.io/github/v/release/ejetaxeblevich/XMLParser?display_name=release&label=Produced&labelColor=orange" alt="XMLParserVersion" />
+        <img src="https://img.shields.io/github/v/release/ejetaxeblevich/XMLParser?display_name=release&label=Released&labelColor=yellow" alt="XMLParserVersion" />
       </td>
     </tr>
     <!-- LuaExtended -->
